@@ -1,0 +1,1 @@
+cff-version: 1.2.0\nmessage: "If you use this repository, please cite it using this metadata."\nauthors:\n  - name: "TdDebugger"\ntitle: "web-diff-monitor"\ndate-released: 2026-12-26\nrepository-code: "https://github.com/TdDebugger/web-diff-monitor"
